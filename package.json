@@ -1,0 +1,27 @@
+{
+  "name": "hw_21.1_todo_babel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src --out-dir dist"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kiril11v/hw_21.1_TODO_BABEL.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kiril11v/hw_21.1_TODO_BABEL/issues"
+  },
+  "homepage": "https://github.com/Kiril11v/hw_21.1_TODO_BABEL#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3"
+  }
+}
